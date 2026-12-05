@@ -892,6 +892,8 @@
 - [MagicArena](https://aizxs.com/tool/magicarena) — MagicArena 是字节跳动推出的国内首个视觉生成大模型对战平台
 - [飞象老师 3.0](https://aizxs.com/tool/feixiang-laoshi) — 飞象老师是面向教育场景的垂直 AI 产品，2026 年 8 月 24 日正式上线 3.0 版本
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) — 通过结构化绘图协议回放白板讲解，提供公开课程和模型评测；生成新课需 API Key。
 ## AI 聊天工具
 
 - [豆包](https://aizxs.com/tool/dou-bao) — 豆包是字节跳动旗下基于自研大模型的多模态 AI 助手
