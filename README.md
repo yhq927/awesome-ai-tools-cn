@@ -404,6 +404,8 @@
 - [泡漫](https://aizxs.com/tool/popmint) — 泡漫是掌阅科技推出的一站式 AI 漫剧生成平台，专注用 AI 重新定义漫剧创作
 - [Vidu S2](https://aizxs.com/tool/vidu-s2) — 生数科技实时视频模型，换风格换背景实时编辑，适合短视频/广告快速出片 · **免费增值**
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) — 通过 CLI / MCP 分析本地视频结构并导出可编辑 VFML 项目；生成后端尚未完整集成。
 ## AI 智能体工具
 
 - [Manus](https://aizxs.com/tool/manus) — Manus 是由中国创业团队 Monica 推出的通用 AI 智能体产品
