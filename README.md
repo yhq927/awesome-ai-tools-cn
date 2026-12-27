@@ -403,6 +403,7 @@
 - [沃创AI Wocreate](https://aizxs.com/tool/wocreate) — 沃创AI(Wocreate)是一款面向电商与社交媒体的 AI 视频生成工具，提供覆盖服装、美妆、食品等全品类的电商视频模板库
 - [泡漫](https://aizxs.com/tool/popmint) — 泡漫是掌阅科技推出的一站式 AI 漫剧生成平台，专注用 AI 重新定义漫剧创作
 - [Vidu S2](https://aizxs.com/tool/vidu-s2) — 生数科技实时视频模型，换风格换背景实时编辑，适合短视频/广告快速出片 · **免费增值**
+- [LobbyClip](https://www.lobbyclip.com/) — 两张照片生成 Hotel Lobby 风格双人短片，支持朋友、情侣或宠物，导出 1–15 秒 480p/720p MP4 · **付费**
 
 ## AI 智能体工具
 
